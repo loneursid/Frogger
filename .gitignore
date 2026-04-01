@@ -1,0 +1,19 @@
+# GameMaker build output
+cache/
+logs/
+temp/
+__vm/
+__yyc/
+*.win
+*.exe
+*.apk
+*.aab
+*.zip
+
+# GameMaker IDE local settings (machine-specific)
+*.lock
+.DS_Store
+Thumbs.db
+
+# Claude Code local settings
+.claude/
